@@ -1,0 +1,27 @@
+<h1>ADD TRANSACTION</h1>
+<a (click)="transactionList()" class="list">GO TO TRANSACTION LISTING</a>
+<br>
+<br>
+
+<form (ngSubmit)="addTransaction()">
+    <label>Transaction Type</label>
+    <br>
+    <select [(ngModel)]="transactionType" name="transactionType" required>
+        <option value="DEBIT">DEBIT</option>
+        <option value="CREDIT">CREDIT</option>
+    </select>
+    <br>
+    <br>
+    <label>Amount</label>
+    <br>
+    <input type="text" [(ngModel)]="amount" name="amount" required>
+    <br>
+    <br>
+    <label>Description</label>
+    <br>
+    <textarea [(ngModel)]="description" name="description" required></textarea>
+    <br>
+    <br>
+    <button type="submit">Submit</button>
+    <p *ngIf="errorMessage" class="error">{{ errorMessage }}</p>
+</form>

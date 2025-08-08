@@ -1,0 +1,8 @@
+.error {
+    color: red;
+}
+
+.list {
+    color: blue;
+    cursor: pointer;
+}
